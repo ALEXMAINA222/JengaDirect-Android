@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087a27"/><stop offset="1" stop-color="#003f18"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8a00"/><stop offset="1" stop-color="#f04b00"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="190" fill="#fff"/>
+<path d="M95 315 512 85 929 315" fill="none" stroke="url(#green)" stroke-width="62" stroke-linejoin="round"/>
+<path d="M512 85 929 315" fill="none" stroke="url(#orange)" stroke-width="62" stroke-linecap="round"/>
+<rect x="448" y="210" width="128" height="105" rx="12" fill="#e8eee9" stroke="#174d2a" stroke-width="12"/>
+<path d="M95 445h834" stroke="#e6ece7" stroke-width="12"/>
+<g>
+ <rect x="82" y="380" width="170" height="62" rx="12" fill="#d8c2a0"/><rect x="82" y="448" width="170" height="62" rx="12" fill="#c8ad86"/><rect x="82" y="516" width="170" height="62" rx="12" fill="#d8c2a0"/>
+ <text x="167" y="421" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#174c85">CEMENT</text>
+ <text x="167" y="489" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#174c85">CEMENT</text>
+ <text x="167" y="557" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#174c85">CEMENT</text>
+ <g fill="#c64d27"><rect x="270" y="388" width="170" height="72" rx="8"/><rect x="270" y="468" width="170" height="72" rx="8"/><rect x="270" y="548" width="170" height="72" rx="8"/></g>
+ <g stroke="#87351e" stroke-width="9" fill="none"><path d="M290 405v37m40-37v37m40-37v37m40-37v37M290 485v37m40-37v37m40-37v37m40-37v37"/></g>
+ <g fill="#9ca3a1" stroke="#747d79" stroke-width="8"><rect x="450" y="475" width="125" height="145" rx="12"/><rect x="585" y="475" width="125" height="145" rx="12"/></g>
+ <g fill="#fff"><rect x="482" y="510" width="60" height="48" rx="8"/><rect x="617" y="510" width="60" height="48" rx="8"/></g>
+ <path d="M730 405h185v48H730z" fill="#d34c40"/><path d="M730 460h185v48H730z" fill="#2473c9"/>
+ <g fill="#c79a62"><rect x="730" y="520" width="185" height="34" rx="7"/><rect x="730" y="565" width="185" height="34" rx="7"/></g>
+ <g stroke="#59636a" stroke-width="12" stroke-linecap="round"><path d="M935 385v220m20-220v220m20-220v220"/></g>
+</g>
+<text x="512" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="116" font-weight="900" letter-spacing="-5"><tspan fill="#00651f">Jenga</tspan><tspan fill="#f36a00">Direct</tspan></text>
+<path d="M115 748 Q512 680 909 748" fill="none" stroke="url(#orange)" stroke-width="18" stroke-linecap="round"/>
+<text x="512" y="810" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-style="italic" font-weight="bold" fill="#06491d">Build Better. Buy Smarter.</text>
+<rect x="0" y="855" width="1024" height="169" fill="url(#green)"/>
+<path d="M0 855h1024" stroke="#ff7a00" stroke-width="18"/>
+<text x="512" y="940" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="bold" fill="#fff">BUILDING MATERIALS</text>
+<text x="512" y="990" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="bold" fill="#fff">MADE EASY</text>
+</svg>
