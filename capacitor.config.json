@@ -1,0 +1,9 @@
+{
+  "appId": "com.jengadirect.app",
+  "appName": "JengaDirect",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f7f9f7"
+  }
+}
