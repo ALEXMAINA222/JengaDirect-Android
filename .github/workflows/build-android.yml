@@ -31,7 +31,7 @@ jobs:
         run: |
           npm install --no-save sharp @capacitor/assets
           mkdir -p assets
-          node --input-type=module -e "import sharp from 'sharp'; await sharp('www/assets/jengadirect-logo.svg').resize(1024,1024,{fit:'contain',background:'#ffffff'}).png().toFile('assets/icon-only.png'); await sharp('www/assets/jengadirect-logo.svg').resize(2732,2732,{fit:'contain',background:'#ffffff'}).png().toFile('assets/splash.png')"
+          node --input-type=module -e "import sharp from 'sharp'; await sharp('www/assets/jengadirect-app-icon.svg').resize(1024,1024,{fit:'contain',background:'#ffffff'}).png().toFile('assets/icon-only.png'); await sharp('www/assets/jengadirect-logo.svg').resize(2732,2732,{fit:'contain',background:'#ffffff'}).png().toFile('assets/splash.png')"
           npx capacitor-assets generate --android
       - name: Sync web app into Android
         run: npx cap sync android
