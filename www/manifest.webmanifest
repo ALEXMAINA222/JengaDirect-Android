@@ -1,0 +1,9 @@
+{
+  "name": "JengaDirect",
+  "short_name": "JengaDirect",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9f7",
+  "theme_color": "#174b35",
+  "description": "Building materials at your doorstep"
+}
