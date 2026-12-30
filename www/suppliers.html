@@ -6,9 +6,20 @@
 <style>
 :root{--g:#174b35;--mint:#eaf4ed;--ink:#17231c;--muted:#68756d;--line:#e1e9e3;--bg:#f6f8f6;--red:#a83232;--gold:#8a5b00}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,Arial,sans-serif}header{background:var(--g);color:#fff;padding:20px 16px}header>div,main{max-width:960px;margin:auto}h1{margin:0;font-size:24px}header p{margin:4px 0 0;color:#dcebe1}main{padding:18px 14px 60px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}.hidden{display:none!important}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.stat{background:var(--mint);padding:12px;border-radius:10px}.stat strong{display:block;font-size:23px;color:var(--g)}label{display:block;font-weight:650;font-size:13px;margin:10px 0 4px}input,select,textarea{font:inherit;width:100%;padding:11px;border:1px solid #cfd9d1;border-radius:9px;background:white;color:var(--ink)}textarea{min-height:66px}button{font:inherit;border:0;border-radius:9px;padding:11px 14px;background:var(--g);color:white;font-weight:700;cursor:pointer}button.secondary{background:#eaf0eb;color:var(--g)}button.danger{background:var(--red)}button:disabled{opacity:.55}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.row>*{flex:1;min-width:130px}.row button{flex:0 0 auto}.muted{color:var(--muted);font-size:13px}.supplier{border:1px solid var(--line);border-radius:12px;padding:13px;margin:10px 0}.supplier h3{margin:0 0 5px}.pill{display:inline-block;border-radius:30px;padding:3px 9px;background:var(--mint);color:var(--g);font-size:12px;font-weight:700}.pill.pending{background:#fff2d7;color:var(--gold)}.pill.suspended{background:#fbe7e7;color:var(--red)}.product{border-top:1px solid var(--line);padding:10px 0}.msg{padding:10px;border-radius:9px;background:var(--mint);margin-top:10px}.error{background:#fbe7e7;color:var(--red)}.tabs{display:flex;gap:8px;overflow:auto;margin-bottom:12px}.tabs button{white-space:nowrap}.tabs button.active{background:#102f22}@media(min-width:650px){.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.stats{grid-template-columns:repeat(3,1fr)}}
+
+/* Small Kenyan flags pinned to all four screen corners */
+.jd-kenya-flags{position:fixed;inset:0;z-index:9999;pointer-events:none}
+.jd-kenya-flag{position:absolute;width:25px;height:16px;border:1px solid rgba(255,255,255,.95);border-radius:2px;box-shadow:0 1px 4px #0005;background:linear-gradient(to bottom,#080808 0 29%,#fff 29% 36%,#b5122b 36% 64%,#fff 64% 71%,#087a35 71% 100%)}
+.jd-kenya-flag:after{content:"";position:absolute;left:46%;top:17%;width:8%;height:66%;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #111}
+.jd-kenya-flag.tl{top:calc(env(safe-area-inset-top,0px) + 5px);left:5px}
+.jd-kenya-flag.tr{top:calc(env(safe-area-inset-top,0px) + 5px);right:5px}
+.jd-kenya-flag.bl{bottom:calc(env(safe-area-inset-bottom,0px) + 5px);left:5px}
+.jd-kenya-flag.br{bottom:calc(env(safe-area-inset-bottom,0px) + 5px);right:5px}
 </style>
 </head>
 <body>
+<div class="jd-kenya-flags" aria-hidden="true"><span class="jd-kenya-flag tl"></span><span class="jd-kenya-flag tr"></span><span class="jd-kenya-flag bl"></span><span class="jd-kenya-flag br"></span></div>
+
 <header><div><h1>JengaDirect Supplier Manager</h1><p>Private owner dashboard · Supplier records and partner prices</p></div></header>
 <main>
 <section id="login" class="card">
